@@ -1,0 +1,18 @@
+{
+  "name": "nemesis-farmer",
+  "version": "1.0.0",
+  "description": "Multi-wallet automation runner for Nemesis.trade testnet (Sepolia). Educational use.",
+  "main": "src/runner.js",
+  "type": "module",
+  "scripts": {
+    "start": "node src/runner.js all",
+    "swap": "node src/runner.js swap",
+    "lp": "node src/runner.js lp",
+    "balances": "node src/balances.js",
+    "fund": "node src/fund.js"
+  },
+  "dependencies": {
+    "dotenv": "^16.4.5",
+    "ethers": "^6.13.4"
+  }
+}
